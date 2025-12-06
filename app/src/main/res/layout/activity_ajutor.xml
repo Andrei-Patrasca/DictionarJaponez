@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Titlu -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ajutor și Ghid Utilizare"
+            android:textSize="24sp"
+            android:textColor="#3F51B5"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="16dp"/>
+
+        <!-- Secțiune 1 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Cum să navighezi"
+            android:textSize="20sp"
+            android:textColor="#FF5722"
+            android:textStyle="bold"
+            android:paddingTop="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Folosește butoanele principale pentru a accesa secțiunile: Alfabet, Cuvinte, Numere\n• Apasă pe orice caracter pentru a vedea detalii suplimentare"
+            android:textSize="16sp"
+            android:lineSpacingMultiplier="1.2"
+            android:paddingBottom="16dp"/>
+
+        <!-- Secțiune 2 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. Învățarea caracterelor"
+            android:textSize="20sp"
+            android:textColor="#FF5722"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Hiragana: Folosit pentru cuvinte japoneze native\n• Katakana: Folosit pentru cuvinte împrumutate\n• Kanji: Caractere chinezești adaptate în japoneză"
+            android:textSize="16sp"
+            android:lineSpacingMultiplier="1.2"
+            android:paddingBottom="16dp"/>
+
+        <!-- Secțiune 3 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="3. Sugestii de învățare"
+            android:textSize="20sp"
+            android:textColor="#FF5722"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Începe cu Hiragana și Katakana\n• Exersează zilnic câte 5 caractere\n• Folosește folii de notițe pentru memorare\n• Asociază fiecare caracter cu imagini sau cuvinte"
+            android:textSize="16sp"
+            android:lineSpacingMultiplier="1.2"
+            android:paddingBottom="16dp"/>
+
+        <!-- Secțiune 4 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="4. Contact"
+            android:textSize="20sp"
+            android:textColor="#FF5722"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pentru întrebări sau sugestii:\nEmail: contact@dictionarjaponez.ro\nWebsite: www.dictionarjaponez.ro"
+            android:textSize="16sp"
+            android:lineSpacingMultiplier="1.2"/>
+
+    </LinearLayout>
+</ScrollView>

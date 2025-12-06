@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ReguliTextStyle">
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="CharacterText">
+        <item name="android:textSize">36sp</item>
+        <item name="android:textColor">#E91E63</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="PronunciationText">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">#333333</item>
+    </style>
+
+    <style name="GroupTitleStyle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#6A1B9A</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+</resources>
